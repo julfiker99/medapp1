@@ -1,0 +1,6 @@
+{
+  "name": "Offline Medical Education & Clinical Decision Support Platform",
+  "description": "An offline-first clinical learning and decision support tool with full disease management, drug interaction checker, clinical calculators, and imaging reference library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
